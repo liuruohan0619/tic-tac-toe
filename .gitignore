@@ -1,0 +1,19 @@
+# 编译产物（只保留 bin/ 下随仓库分发的可执行文件）
+*.obj
+*.o
+*.pdb
+*.ilk
+*.res
+*.exe
+!bin/*.exe
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
